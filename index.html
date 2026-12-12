@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marea – Digital marketing agency in Panama City</title>
+  <meta name="description" content="Marea is a bilingual digital marketing agency in Panama City: SEO, paid social, Google Ads, websites and WhatsApp automation. (Practice site – fictional company.)">
+  <meta name="theme-color" content="#F7F4EE">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Hide animated items before the first paint – only when motion is allowed.
+    // Safety net: if the animation libraries haven't started after 4 seconds, show everything.
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('anim');
+      setTimeout(function () {
+        if (!window.gsap) document.documentElement.classList.remove('anim');
+      }, 4000);
+    }
+  </script>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="logo" aria-label="Marea home">
+        <svg viewBox="0 0 168 40" aria-hidden="true">
+          <circle cx="20" cy="20" r="18" fill="#14B8A0"/>
+          <path d="M6 17c4.7-4 9.3-4 14 0s9.3 4 14 0" fill="none" stroke="#0E1B22" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M6 25c4.7-4 9.3-4 14 0s9.3 4 14 0" fill="none" stroke="#FF5E3A" stroke-width="3.2" stroke-linecap="round"/>
+          <text x="48" y="29" font-size="27" font-weight="700" letter-spacing="-1" fill="currentColor">marea</text>
+        </svg>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="btn btn-primary btn-sm" data-magnetic>
+          <span class="btn-label"><span>Start a project</span></span>
+          <span class="btn-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== 1. Hero ===== -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-top">
+          <p class="tag reveal">Digital marketing · Panama City</p>
+          <p class="hero-side reveal">Bilingual team<br>Est. 2018 · Casco Viejo</p>
+        </div>
+
+        <h1 class="hero-title" aria-label="Marketing that moves like the tide.">
+          <span class="line" aria-hidden="true"><span>Marketing that</span></span>
+          <span class="line" aria-hidden="true"><span>moves like the <em>tide.</em></span></span>
+        </h1>
+
+        <div class="hero-bottom">
+          <p class="hero-lead reveal">
+            We help Panamanian brands get found, get chosen and grow – with SEO, paid social,
+            Google Ads and websites that turn visitors into customers. In Spanish and English.
+          </p>
+          <div class="hero-actions reveal">
+            <a href="#contact" class="btn btn-primary" data-magnetic>
+              <span class="btn-label"><span>Book a free strategy call</span></span>
+              <span class="btn-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </a>
+            <a href="#work" class="btn btn-secondary" data-magnetic>
+              <span class="btn-label"><span>See our results</span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-media-wrap">
+        <div class="hero-media" id="heroMedia">
+          <video class="hero-video" autoplay muted loop playsinline preload="metadata"
+                 poster="https://images.pexels.com/videos/9806390/pexels-photo-9806390.jpeg?auto=compress&w=1280"
+                 aria-label="Aerial view of ocean waves">
+            <source src="https://videos.pexels.com/video-files/9806390/9806390-sd_960_540_25fps.mp4" type="video/mp4">
+          </video>
+          <div class="hero-media-badge">
+            <span class="dot" aria-hidden="true"></span> Riding the wave since 2018
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2. Client marquee ===== -->
+    <section class="marquee" aria-label="Some of our clients">
+      <div class="marquee-skew" id="marqueeSkew">
+        <div class="marquee-track">
+          <ul>
+            <li>Altura Coffee</li><li>Puerto Sal</li><li>Selva Fit</li><li>Casa Mangle</li>
+            <li>Rumbo Travel</li><li>Brisa Rentals</li><li>Cacao Norte</li><li>Isla Bonita Surf</li>
+          </ul>
+          <ul aria-hidden="true">
+            <li>Altura Coffee</li><li>Puerto Sal</li><li>Selva Fit</li><li>Casa Mangle</li>
+            <li>Rumbo Travel</li><li>Brisa Rentals</li><li>Cacao Norte</li><li>Isla Bonita Surf</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3. Manifesto (new) – words light up on scroll ===== -->
+    <section class="section manifesto" id="manifesto">
+      <div class="container">
+        <p class="tag reveal">Our manifesto</p>
+        <p class="manifesto-text" id="manifestoText">
+          Panama connects two oceans. We connect brands with the people looking for them. No vanity
+          metrics, no jargon, no long contracts – just clear plans, honest numbers and marketing that
+          keeps moving, like the tide.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== 4. Services – sticky left, scrolling right ===== -->
+    <section class="section services" id="services">
+      <div class="container services-grid">
+        <aside class="services-intro">
+          <div class="services-sticky">
+            <p class="tag">What we do</p>
+            <h2>Six ways we make <em>waves.</em></h2>
+            <p class="services-lead">Pick one service or let us run the whole channel mix. Every plan starts with a free audit.</p>
+            <div class="services-counter" aria-hidden="true">
+              <span id="serviceNow">01</span><span class="sep">/</span><span>06</span>
+            </div>
+            <ol class="services-index" id="servicesIndex" aria-hidden="true">
+              <li class="active">SEO &amp; content</li>
+              <li>Paid social</li>
+              <li>Google Ads</li>
+              <li>Websites</li>
+              <li>Branding</li>
+              <li>WhatsApp &amp; email</li>
+            </ol>
+            <a href="#contact" class="btn btn-secondary" data-magnetic>
+              <span class="btn-label"><span>Get a free audit</span></span>
+            </a>
+          </div>
+        </aside>
+
+        <div class="services-list">
+          <article class="service-card">
+            <div class="service-media"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&q=70&auto=format&fit=crop" alt="Analytics graphs on a laptop screen" width="900" height="600" loading="lazy"></div>
+            <div class="service-body">
+              <span class="service-num">01</span>
+              <h3>SEO &amp; content</h3>
+              <p>Rank on Google for what Panamanians actually search – in both languages. Keyword research, technical fixes and articles people want to read.</p>
+            </div>
+          </article>
+          <article class="service-card">
+            <div class="service-media"><img src="https://images.unsplash.com/photo-1611926653458-09294b3142bf?w=900&q=70&auto=format&fit=crop" alt="Social media app icons on a smartphone" width="900" height="600" loading="lazy"></div>
+            <div class="service-body">
+              <span class="service-num">02</span>
+              <h3>Paid social</h3>
+              <p>Instagram, Facebook and TikTok campaigns built around creative that stops the scroll – and tracked down to the sale.</p>
+            </div>
+          </article>
+          <article class="service-card">
+            <div class="service-media"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&q=70&auto=format&fit=crop" alt="Laptop showing a dashboard on a glass table" width="900" height="600" loading="lazy"></div>
+            <div class="service-body">
+              <span class="service-num">03</span>
+              <h3>Google Ads</h3>
+              <p>Search, Maps and YouTube ads tuned every week for cost per lead, not clicks.</p>
+            </div>
+          </article>
+          <article class="service-card">
+            <div class="service-media"><img src="https://images.unsplash.com/photo-1599658880436-c61792e70672?w=900&q=70&auto=format&fit=crop" alt="Person designing on a laptop" width="900" height="600" loading="lazy"></div>
+            <div class="service-body">
+              <span class="service-num">04</span>
+              <h3>Websites &amp; landing pages</h3>
+              <p>Fast, mobile-first sites designed to convert – most of Panama browses on a phone.</p>
+            </div>
+          </article>
+          <article class="service-card">
+            <div class="service-media"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=900&q=70&auto=format&fit=crop" alt="Colour swatch book fanned out" width="900" height="600" loading="lazy"></div>
+            <div class="service-body">
+              <span class="service-num">05</span>
+              <h3>Branding</h3>
+              <p>Names, logos and visual identities with a clear story people remember.</p>
+            </div>
+          </article>
+          <article class="service-card">
+            <div class="service-media"><img src="https://images.unsplash.com/photo-1724862936518-ae7fcfc052c1?w=900&q=70&auto=format&fit=crop" alt="Hand holding a smartphone with a chat app open" width="900" height="600" loading="lazy"></div>
+            <div class="service-body">
+              <span class="service-num">06</span>
+              <h3>WhatsApp &amp; email automation</h3>
+              <p>Answer leads in seconds and follow up on autopilot, where your customers already chat.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. Work – pinned horizontal scroll ===== -->
+    <section class="work" id="work">
+      <div class="work-pin">
+        <div class="work-track" id="workTrack">
+          <div class="work-intro">
+            <p class="tag">Selected work</p>
+            <h2>Results, not <em>reports.</em></h2>
+            <p class="work-note">Example projects for this practice site – the brands are fictional.</p>
+            <p class="work-hint" aria-hidden="true">Keep scrolling <span>→</span></p>
+          </div>
+
+          <article class="work-card">
+            <div class="work-media"><img src="https://images.unsplash.com/photo-1561986810-4f3ba2f46ceb?w=1100&q=70&auto=format&fit=crop" alt="Roasted coffee beans" width="1100" height="800" loading="lazy"></div>
+            <div class="work-info">
+              <div class="work-tags"><span>SEO</span><span>Content</span></div>
+              <h3>Altura Coffee</h3>
+              <p>A Boquete roaster now ranks first for "café de especialidad Panamá".</p>
+              <p class="work-result"><strong>+318%</strong> organic traffic in 6 months</p>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-media"><img src="https://images.unsplash.com/photo-1705094620532-f7e5d9a62002?w=1100&q=70&auto=format&fit=crop" alt="Aerial view of a small Caribbean island with a boat" width="1100" height="800" loading="lazy"></div>
+            <div class="work-info">
+              <div class="work-tags"><span>Paid social</span><span>TikTok</span></div>
+              <h3>Rumbo Travel</h3>
+              <p>Short-form video campaigns for weekend trips to San Blas and Bocas del Toro.</p>
+              <p class="work-result"><strong>5.2×</strong> return on ad spend</p>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-media"><img src="https://images.unsplash.com/photo-1536922246289-88c42f957773?w=1100&q=70&auto=format&fit=crop" alt="Two people doing box jumps in a gym" width="1100" height="800" loading="lazy"></div>
+            <div class="work-info">
+              <div class="work-tags"><span>Website</span><span>WhatsApp</span></div>
+              <h3>Selva Fit</h3>
+              <p>A new booking site plus WhatsApp reminders for a gym chain in Panama City.</p>
+              <p class="work-result"><strong>−41%</strong> missed classes</p>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-media"><img src="https://images.unsplash.com/photo-1656781313303-51379444b553?w=1100&q=70&auto=format&fit=crop" alt="Colonial buildings with balconies and trees" width="1100" height="800" loading="lazy"></div>
+            <div class="work-info">
+              <div class="work-tags"><span>Branding</span><span>Google Ads</span></div>
+              <h3>Casa Mangle</h3>
+              <p>A new identity and direct-booking ads for a boutique hotel in Casco Viejo.</p>
+              <p class="work-result"><strong>2×</strong> direct bookings</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="work-progress" aria-hidden="true"><span id="workProgress"></span></div>
+      </div>
+    </section>
+
+    <!-- ===== 6. Process – background turns mint ===== -->
+    <section class="section process" id="process" data-bg="#DDF2EC">
+      <div class="container">
+        <div class="section-head">
+          <p class="tag reveal">How we work</p>
+          <h2 class="reveal">From first call to first results in <em>90 days.</em></h2>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-num">01</span>
+            <div>
+              <h3>Dive in</h3>
+              <p>A free call and audit of your website, ads and competitors.</p>
+            </div>
+            <span class="step-time">Week 1</span>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">02</span>
+            <div>
+              <h3>Chart the course</h3>
+              <p>A clear 90-day plan with goals, budget and the channels that fit you.</p>
+            </div>
+            <span class="step-time">Week 2</span>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">03</span>
+            <div>
+              <h3>Launch</h3>
+              <p>We build the pages, write the ads and switch everything on.</p>
+            </div>
+            <span class="step-time">Weeks 3–4</span>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">04</span>
+            <div>
+              <h3>Ride the wave</h3>
+              <p>Weekly tweaks, a monthly report in plain words, and scaling what works.</p>
+            </div>
+            <span class="step-time">Ongoing</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== 7. Impact numbers (new) – background turns peach ===== -->
+    <section class="section impact" id="impact" data-bg="#FFE6DC">
+      <div class="container">
+        <div class="section-head">
+          <p class="tag reveal">Impact</p>
+          <h2 class="reveal">The numbers behind the <em>tide.</em></h2>
+        </div>
+
+        <div class="impact-grid">
+          <div class="impact-item reveal">
+            <p class="impact-num"><span class="count" data-to="120">120</span>+</p>
+            <p>Panamanian brands grown since 2018</p>
+          </div>
+          <div class="impact-item reveal">
+            <p class="impact-num"><span class="count" data-to="4.6" data-decimals="1">4.6</span>×</p>
+            <p>Average return on ad spend</p>
+          </div>
+          <div class="impact-item reveal">
+            <p class="impact-num">$<span class="count" data-to="3.2" data-decimals="1">3.2</span>M</p>
+            <p>Ad budget managed every year</p>
+          </div>
+          <div class="impact-item reveal">
+            <p class="impact-num"><span class="count" data-to="2">2</span> min</p>
+            <p>Average lead reply time with our WhatsApp flows</p>
+          </div>
+        </div>
+        <p class="impact-note reveal">Figures are invented for this practice site.</p>
+      </div>
+    </section>
+
+    <!-- ===== 8. Why Marea (bento) – background back to paper ===== -->
+    <section class="section" id="about" data-bg="#F7F4EE">
+      <div class="container">
+        <div class="section-head">
+          <p class="tag reveal">Why Marea</p>
+          <h2 class="reveal">Local know-how, <em>global</em> standards.</h2>
+        </div>
+
+        <div class="bento">
+          <div class="bento-item bento-photo bento-big reveal">
+            <img src="https://images.unsplash.com/photo-1524544187526-2b2855b65f16?w=1200&q=70&auto=format&fit=crop" alt="Panama City skyline by the water" width="1200" height="900" loading="lazy">
+            <div class="bento-caption">
+              <h3>Made in Panama</h3>
+              <p>Our team lives here. We know Carnaval week, Black Friday in the malls, and why your customers ask for prices on WhatsApp.</p>
+            </div>
+          </div>
+          <div class="bento-item bento-tide reveal">
+            <h3>Bilingual by default</h3>
+            <p>Every ad, page and post in natural Spanish and English.</p>
+          </div>
+          <div class="bento-item reveal">
+            <h3>No long contracts</h3>
+            <p>Month to month. We keep you by getting results.</p>
+          </div>
+          <div class="bento-item bento-photo reveal">
+            <img src="https://images.unsplash.com/photo-1758876022295-00ec1f0e39f4?w=800&q=70&auto=format&fit=crop" alt="Two people planning with sticky notes on a wall" width="800" height="600" loading="lazy">
+          </div>
+          <div class="bento-item bento-quote reveal">
+            <blockquote>
+              “Marea answered our questions faster than our own team. Bookings doubled before the high season even started.”
+            </blockquote>
+            <p class="quote-by">– Daniela R., owner of Casa Mangle (fictional)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 9. Pricing ===== -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head center">
+          <p class="tag reveal">Packages</p>
+          <h2 class="reveal">Simple plans. <em>Clear</em> prices.</h2>
+          <p class="section-note reveal">Monthly fees in USD, ad spend not included.</p>
+        </div>
+
+        <div class="pricing">
+          <div class="price-card reveal">
+            <h3>Ola</h3>
+            <p class="price-for">For new and small businesses</p>
+            <p class="price"><span>$</span>650<small>/month</small></p>
+            <ul>
+              <li>One ad channel (Meta or Google)</li>
+              <li>8 social posts per month</li>
+              <li>Monthly report</li>
+              <li>WhatsApp support</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary btn-block" data-magnetic>
+              <span class="btn-label"><span>Choose Ola</span></span>
+            </a>
+          </div>
+
+          <div class="price-card price-featured reveal">
+            <span class="price-badge">Most popular</span>
+            <h3>Corriente</h3>
+            <p class="price-for">For brands ready to grow</p>
+            <p class="price"><span>$</span>1,450<small>/month</small></p>
+            <ul>
+              <li>Meta + Google Ads</li>
+              <li>SEO for 10 key pages</li>
+              <li>16 social posts per month</li>
+              <li>WhatsApp lead flow</li>
+              <li>Fortnightly calls</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-block btn-on-dark" data-magnetic>
+              <span class="btn-label"><span>Choose Corriente</span></span>
+              <span class="btn-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </a>
+          </div>
+
+          <div class="price-card reveal">
+            <h3>Marea Alta</h3>
+            <p class="price-for">For established companies</p>
+            <p class="price"><span>$</span>3,200<small>/month</small></p>
+            <ul>
+              <li>All channels incl. TikTok &amp; YouTube</li>
+              <li>Full SEO and content plan</li>
+              <li>Landing pages included</li>
+              <li>Dedicated account manager</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary btn-block" data-magnetic>
+              <span class="btn-label"><span>Choose Marea Alta</span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 10. FAQ ===== -->
+    <section class="section" id="faq">
+      <div class="container faq-grid">
+        <div class="faq-intro">
+          <p class="tag reveal">FAQ</p>
+          <h2 class="reveal">Good <em>questions.</em></h2>
+          <p class="section-note reveal">Something else on your mind? Message us on WhatsApp.</p>
+        </div>
+
+        <div class="faq">
+          <details class="reveal">
+            <summary>How soon will I see results?</summary>
+            <p>Ads usually bring the first leads in 1–2 weeks. SEO takes longer: most clients see real growth after 3–6 months.</p>
+          </details>
+          <details class="reveal">
+            <summary>Do you only work with companies in Panama?</summary>
+            <p>Most of our clients are in Panama, but we also help brands in Costa Rica, Colombia and the US reach Panamanian customers.</p>
+          </details>
+          <details class="reveal">
+            <summary>How much should I spend on ads?</summary>
+            <p>We recommend starting from $500 a month on top of our fee. We'll suggest a budget after the free audit.</p>
+          </details>
+          <details class="reveal">
+            <summary>Can I cancel anytime?</summary>
+            <p>Yes. All plans are month to month with 30 days' notice.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 11. Contact ===== -->
+    <section class="section contact" id="contact">
+      <div class="container contact-inner">
+        <div class="contact-copy">
+          <p class="tag reveal">Contact</p>
+          <h2 class="reveal">¿Hablamos? Let's make <em>waves.</em></h2>
+          <p class="contact-lead reveal">Tell us about your business and we'll reply within one working day with ideas – free.</p>
+          <ul class="contact-list reveal">
+            <li><span>Email</span> hola@marea.example</li>
+            <li><span>WhatsApp</span> +507 6000-0000</li>
+            <li><span>Studio</span> Casco Viejo, Panama City</li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <label>Your name
+            <input type="text" name="name" autocomplete="name" required>
+          </label>
+          <label>Email
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+          <label>What do you need?
+            <select name="service">
+              <option>SEO &amp; content</option>
+              <option>Paid social</option>
+              <option>Google Ads</option>
+              <option>Website</option>
+              <option>Branding</option>
+              <option>Not sure yet</option>
+            </select>
+          </label>
+          <label>Message
+            <textarea name="message" rows="4"></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary btn-block" data-magnetic>
+            <span class="btn-label"><span>Send message</span></span>
+            <span class="btn-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <p>Digital marketing agency · Panama City</p>
+        <nav aria-label="Footer">
+          <a href="#services">Services</a>
+          <a href="#work">Work</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-wordmark-wrap" aria-hidden="true">
+        <p class="footer-wordmark" id="footerWordmark">marea</p>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Marea. A practice website – Marea is not a real company.</p>
+        <p>Photos: <a href="https://unsplash.com" rel="noopener">Unsplash</a> · Video: <a href="https://www.pexels.com" rel="noopener">Pexels</a></p>
+        <p id="version">v1 – first commit</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Animation libraries (free). If they fail to load, the page still works without animation. -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js" defer></script>
+  <script src="main.js" defer></script>
+</body>
+</html>
