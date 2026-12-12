@@ -18,3 +18,4 @@ A practice website for learning Git, GitHub, Vercel and AWS Amplify.
 **Repository (repo):** a project folder plus its whole change history.
 **Local:** the copy on your Mac. **Remote (origin):** the copy on GitHub.
 **Push:** local → GitHub. **Pull:** GitHub → local.
+Edited on GitHub.
